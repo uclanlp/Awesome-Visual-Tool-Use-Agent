@@ -2447,6 +2447,21 @@ Within each section, entries are listed newest-first by arXiv id; entries withou
 
 ### GUI and Computer-Use Tasks
 
+🔹 [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)
+- 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2612.44286)
+- 👤 **Authors:** Sungguk Cha
+- 🗓️ **Date:** 2026-12-28
+- 📑 **Publisher:** arXiv.org
+- 💻 **Official Code:** [TickCUA](https://huggingface.co/sungguk/TickCUA-0.2M)
+- 🏷️ **Type:** Benchmark
+- 🗂️ **Data:** [Dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards)
+- 💡 **TL;DR:** TickCUA Boards tests whether a GUI agent can use earlier alerts to choose different clicks on two identical final screens after the rows move.
+- 📝 **Abstract:**
+    <details>
+    <summary>Expand</summary>
+    TickCUA is a real-time computer-use agent with just 0.2M parameters. Given one of four commands on a fixed-column job list, it watches the screen at 10 Hz on one CPU core, remembers a brief alert and finds the right job after sorting. In live Chromium trials with two inference threads, it opens 1,151 of 1,152 requested reports. We train TickCUA and Qwen3-VL-2B on the same 256 lists, giving TickCUA extra position, event, identity and memory labels. We test on 512 new lists. In each of 2,048 pairs, reversing the alerts changes the correct click on an identical final screen. Across three fits, TickCUA solves both orders within 600 ms of activation in 97.51% of pairs, compared with 98.86% for Qwen. TickCUA uses 1/9,869 as many parameters and averages 1.89 ms per matched frame on the GPU, compared with 19.37 ms for Qwen.
+    </details>
+
 🔹 [Scaling Computer-Use Grounding via User Interface Decomposition and Synthesis](https://arxiv.org/abs/2505.13227)
 - 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2505.13227)
 - 👤 **Authors:** Tianbao Xie, Jiaqi Deng, Xiaochuan Li, Junlin Yang, Haoyuan Wu, Jixuan Chen, Wenjing Hu, Xinyuan Wang, Yuhui Xu, Zekun Wang, Yiheng Xu, Junli Wang, Doyen Sahoo, Tao Yu, Caiming Xiong
